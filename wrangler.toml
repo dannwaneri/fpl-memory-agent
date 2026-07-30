@@ -1,0 +1,12 @@
+name = "fpl-memory-agent"
+main = "src/index.ts"
+compatibility_date = "2026-07-23"
+compatibility_flags = ["nodejs_compat"]
+
+[[durable_objects.bindings]]
+name = "MANAGER_DO"
+class_name = "ManagerDO"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["ManagerDO"]

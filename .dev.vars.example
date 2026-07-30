@@ -1,0 +1,16 @@
+FPL_API_BASE=https://fantasy.premierleague.com/api
+
+# Which src/llm-client.ts provider /advise uses. "qwen" (default) or
+# "anthropic". Switching this alone swaps the provider -- no code change.
+MODEL_PROVIDER=qwen
+
+QWEN_API_KEY=sk-your-dashscope-key-here
+QWEN_BASE_URL=https://dashscope-intl.aliyuncs.com/compatible-mode/v1
+QWEN_MODEL=qwen-plus
+
+# Only needed when MODEL_PROVIDER=anthropic
+ANTHROPIC_API_KEY=sk-ant-your-key-here
+ANTHROPIC_MODEL=claude-sonnet-5
+
+# Per-manager daily cap on POST /advise calls. Defaults to 20 if unset.
+ADVISE_DAILY_LIMIT=20
